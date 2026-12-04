@@ -3,6 +3,43 @@
 All notable changes to LeapMotor Mate are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## 5.8.0 — 2026-12-04
+
+See [the notes](docs/releases/v5.8.0.md).
+
+- **Statistics in tabs, and Charts** ([#519](https://github.com/ProtossBlaster/leapmotor-mate/pull/519), @arekm).
+  Statistics is split into *Totals*, *Consumption*, *Energy*, *Months* and *Charts*, each at its own address.
+  *Charts* draws any of the car's readings over up to 90 days, beside what the car was doing and chosen events,
+  with six ready-made views. *Months* opens the newest month the first time it is shown.
+- **The Events page reads only the events around its period**, with a new index on `events`: same rows, read faster.
+- **The demo's last week is recorded like a real car's**, tyre pressures included.
+
+## 5.7.1 — 2026-12-04
+
+See [the notes](docs/releases/v5.7.1.md).
+
+- **The Last charge card says when the charge was** ([#521](https://github.com/ProtossBlaster/leapmotor-mate/pull/521), @arekm).
+  The Overview's card starts with the charge's day and times, as its row on *Charges* says them.
+
+## 5.7.0 — 2026-12-04
+
+See [the notes](docs/releases/v5.7.0.md).
+
+- **The Map follows the trip in progress** ([D#518](https://github.com/ProtossBlaster/leapmotor-mate/discussions/518), @Kejanj).
+  A red line over the blue routes grows while the car drives, and goes when the trip ends.
+- **The T03 has no Defrost** ([#510](https://github.com/ProtossBlaster/leapmotor-mate/issues/510), @chengler).
+  Not on *Commands*, in the climate schedule, in Home Assistant, nor as a command.
+
+## 5.6.2 — 2026-12-04
+
+See [the notes](docs/releases/v5.6.2.md).
+
+- **Statistics wording and decimal marks** ([#517](https://github.com/ProtossBlaster/leapmotor-mate/pull/517), @arekm).
+  "Charge sessions: N", "Collapse all", "Regen per day"; the temperature curve's numbers use the
+  language's decimal mark.
+- **The demo ends when it is seeded** ([#517](https://github.com/ProtossBlaster/leapmotor-mate/pull/517), @arekm).
+  In a charge in progress, with no cloud call for the car's own consumption card.
+
 ## 5.6.1 — 2026-12-03
 
 See [the notes](docs/releases/v5.6.1.md).

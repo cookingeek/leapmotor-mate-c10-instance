@@ -3,6 +3,23 @@
 All notable changes to LeapMotor Mate are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## 5.10.1 — 2026-12-06
+
+See [the notes](docs/releases/v5.10.1.md).
+
+- **On the T03 the A/C tile is one switch** ([#510](https://github.com/ProtossBlaster/leapmotor-mate/issues/510), @chengler).
+  *A/C AUTO* becomes *A/C*: on whenever the climate is on; *Turn On* starts the last mode Mate read
+  while the climate was on, Cool when none was read. Every other car keeps *A/C AUTO*.
+
+## 5.10.0 — 2026-12-06
+
+See [the notes](docs/releases/v5.10.0.md).
+
+- **A faint grid on every chart** ([#525](https://github.com/ProtossBlaster/leapmotor-mate/pull/525), @arekm).
+  A horizontal line at each number of the scale, one colour on every chart; no vertical lines.
+- **A scale's numbers are the values of its lines** ([#525](https://github.com/ProtossBlaster/leapmotor-mate/pull/525), @arekm).
+  Battery health's capacity scale goes in whole steps; the consumption ranking and parked drain show up to two decimals.
+
 ## 5.9.1 — 2026-12-06
 
 See [the notes](docs/releases/v5.9.1.md).
